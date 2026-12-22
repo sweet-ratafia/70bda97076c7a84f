@@ -22,7 +22,7 @@ jobs:
           } >> $GITHUB_OUTPUT
 
       - name: Checkout using PR head.ref against the base repo
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@v4.4.0
         with:
           ref: ${{ steps.pr.outputs.ref }}
           repository: ${{ github.repository }}
